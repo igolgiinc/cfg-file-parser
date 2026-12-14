@@ -28,5 +28,8 @@
         "parser-ts": "^0.6.14",
         "utility-types": "^3.10.0"
     },
+    "resolutions": {
+        "tar": "^8.0.0"
+    },    
     "private": true
 }
